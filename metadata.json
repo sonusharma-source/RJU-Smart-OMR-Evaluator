@@ -1,0 +1,6 @@
+{
+  "name": "RJU Smart OMR Evaluation System",
+  "description": "University-grade automated Optical Mark Recognition scanning, configurable answer key evaluation, analytics dashboard, and official PDF marksheet generation system for RJU University.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
